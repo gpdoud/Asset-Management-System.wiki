@@ -10,6 +10,6 @@ AMS will track the acquisition, management, maintenance, and disposition of asse
 
 AMS will be a full-stack application using the following technologies for each layer in the stack.
 
-  * Front-end tier : *Angular 4 & Typescript*
+  * Front-end tier : **Angular 4 & Typescript**
   * Back-end tier: *C#, EntityFramework, MVC, WebAPI*
   * Data tier: *SQL Server*
