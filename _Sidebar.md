@@ -2,7 +2,7 @@
 + [Data Models](https://github.com/gpdoud/Asset-Management-System/wiki/Data-Models)
     + [User]()
     + [Vendor]()
-    + [Asset]()
+    + [Asset](https://github.com/gpdoud/Asset-Management-System/wiki/Asset)
     + [Vehicle]()
     + [ServiceRecord]()
     + [Documents]()
