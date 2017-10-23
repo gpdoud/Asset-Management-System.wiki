@@ -7,3 +7,6 @@
     + [ServiceRecord](https://github.com/gpdoud/Asset-Management-System/wiki/ServiceRecord)
     + [Document](https://github.com/gpdoud/Asset-Management-System/wiki/Documents)
     + [Location](https://github.com/gpdoud/Asset-Management-System/wiki/Location)
++ [Services](https://github.com/gpdoud/Asset-Management-System/wiki/Services)
+    + Service 1
+    + Service 2
