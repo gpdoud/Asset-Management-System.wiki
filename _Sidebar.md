@@ -5,5 +5,5 @@
     + [Asset](https://github.com/gpdoud/Asset-Management-System/wiki/Asset)
     + [Vehicle](https://github.com/gpdoud/Asset-Management-System/wiki/Vehicle)
     + [ServiceRecord](https://github.com/gpdoud/Asset-Management-System/wiki/ServiceRecord)
-    + [Documents](https://github.com/gpdoud/Asset-Management-System/wiki/Documents)
+    + [Document](https://github.com/gpdoud/Asset-Management-System/wiki/Documents)
     + [Location](https://github.com/gpdoud/Asset-Management-System/wiki/Location)
