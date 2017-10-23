@@ -10,3 +10,4 @@
 + [Services](https://github.com/gpdoud/Asset-Management-System/wiki/Services)
     + Service 1
     + Service 2
++ [Web API Routes](https://github.com/gpdoud/Asset-Management-System/wiki/Web-API-Routes)
