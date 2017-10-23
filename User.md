@@ -2,9 +2,11 @@
 
 I think the basic information we might need would be just this:
 
-    Id: number;
-    Username: string;
-    FirstName: string;
-    LastName: string;
-    AdminLevel: number;
-    IsActive: boolean;
+	Id: number;
+	Username: string;
+	Password: string,
+	FirstName: string;
+	LastName: string;
+	Email: string;
+	AdminLevel: number;
+	IsActive: boolean;
