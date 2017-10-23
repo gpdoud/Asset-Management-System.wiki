@@ -1,6 +1,6 @@
 + [Home](https://github.com/gpdoud/Asset-Management-System/wiki)
 + [Data Models](https://github.com/gpdoud/Asset-Management-System/wiki/Data-Models)
-    + [User]()
+    + [User](https://github.com/gpdoud/Asset-Management-System/wiki/User)
     + [Vendor]()
     + [Asset](https://github.com/gpdoud/Asset-Management-System/wiki/Asset)
     + [Vehicle]()
