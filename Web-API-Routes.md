@@ -6,6 +6,7 @@ maybe use API/{controller}/{action}/{id}???
 * Users/Add
 * Users/Change
 * Users/Get/:id
+* Users/Login?username={Username}&password={Password}
 * Users/List
 * Users/Remove/:id
 
