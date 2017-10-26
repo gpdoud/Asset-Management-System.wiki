@@ -11,15 +11,16 @@ maybe use API/{controller}/{action}/{id}???
 * Users/Remove/:id
 
 ### Asset
-* Asset/Add
-* Asset/Change
-* Asset/Get/:id
-* Asset/List
-* Asset/Remove/:id
+* Assets/Add
+* Assets/Change
+* Assets/Get/:id
+* Assets/List
+* Assets/Remove/:id
+* Assets/Search?location="string"&licenseplate="string"
 
 ### Vehicle
-* Vehicle/Add
-* Vehicle/Change
-* Vehicle/Get/:id
-* Vehicle/List
-* Vehicle/Remove/:id
+* Vehicles/Add
+* Vehicles/Change
+* Vehicles/Get/:id
+* Vehicles/List
+* Vehicles/Remove/:id
