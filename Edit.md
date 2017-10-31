@@ -10,8 +10,8 @@
  // input forms go here
 
 	    <div class='text-center'>
-		    <button (click)='update()' id='update' class='col-md-11 col-md-offset-1 btn btn-success'>Update</button>&nbsp;
-		    <button (click)='remove()' id='remove' class="col-md-11 col-md-offset-1 btn btn-danger">Delete</button>
+		<button (click)='update()' id='update' class='col-md-11 col-md-offset-1 btn btn-success'>Update</button>&nbsp;
+		<button (click)='remove()' id='remove' class="col-md-11 col-md-offset-1 btn btn-danger">Delete</button>
 	    </div>
 
 	    <div class='form-group' >
