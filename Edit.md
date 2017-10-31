@@ -1,8 +1,8 @@
-` <menu-comp></menu-comp>
-<div id="firstDivAddEditList" class="MainContent form-horizontal">
+     <menu-comp></menu-comp>
+     <div id="firstDivAddEditList" class="MainContent form-horizontal">
 
-	<div class="pageTitle"><span>Edit _____</span></div>
-	
+	    <div class="pageTitle"><span>Edit _____</span></div>
+	  
 	<div class="addEditDiv">
 	<form id="addEditForm" *ngIf="_______">
 	<div class='form-group' >
@@ -29,4 +29,4 @@
 
 	</form>	
 </div>
-</div> `
+</div>
