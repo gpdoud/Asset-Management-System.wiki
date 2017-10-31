@@ -11,3 +11,4 @@
     + Service 1
     + Service 2
 + [Web API Routes](https://github.com/gpdoud/Asset-Management-System/wiki/Web-API-Routes)
++ [HTML Templates](https://github.com/gpdoud/Asset-Management-System/wiki/HTML-Templates)
