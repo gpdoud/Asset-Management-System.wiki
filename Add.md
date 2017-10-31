@@ -1,4 +1,7 @@
-<!-- <menu-comp></menu-comp>
+<!DOCTYPE HTML>
+<header></header>
+
+<menu-comp></menu-comp>
 <div id="firstDivAddEditList" class="MainContent form-horizontal">
 
 	<div class="pageTitle"><span>Add ____</span></div>
