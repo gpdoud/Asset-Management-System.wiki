@@ -1,4 +1,4 @@
-/* <menu-comp></menu-comp>
+<menu-comp></menu-comp>
 
 <div id="firstDivAddEditList" class ="MainContent form-horizontal">
 
@@ -30,4 +30,3 @@
 	</table>
 </div>
 </div>
-*/
