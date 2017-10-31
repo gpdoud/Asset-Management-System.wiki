@@ -1,7 +1,7 @@
-<!--
-<menu-comp></menu-comp>
 
-<div id="firstDivAddEditList" class ="MainContent form-horizontal">
+    <menu-comp></menu-comp>
+
+    <div id="firstDivAddEditList" class ="MainContent form-horizontal">
 
 	<div class="pageTitle">
 		<span>Users</span>
@@ -10,6 +10,7 @@
 	<div id ="table">
 	<table class="table" *ngIf=__________>
 		<tr>
+                        //table headers go here
 			<th></th>
 			<th></th>
 			<th></th>
@@ -17,7 +18,7 @@
 			<th></th>
 			<th></th>
 		</tr>
-			<!-- for each loop-->
+			//table data goes here
 		<tr>
 			<td></td>
 			<td></td>
@@ -29,6 +30,5 @@
 			</td>
 		</tr>
 	</table>
-</div>
-</div>
--->
+    </div>
+    </div>
