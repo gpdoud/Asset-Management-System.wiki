@@ -12,3 +12,6 @@
     + Service 2
 + [Web API Routes](https://github.com/gpdoud/Asset-Management-System/wiki/Web-API-Routes)
 + [HTML Templates](https://github.com/gpdoud/Asset-Management-System/wiki/HTML-Templates)
+    + [List](https://github.com/gpdoud/Asset-Management-System/wiki/User)
+    + [Add](https://github.com/gpdoud/Asset-Management-System/wiki/Vendor)
+    + [Edit](https://github.com/gpdoud/Asset-Management-System/wiki/Asset)
